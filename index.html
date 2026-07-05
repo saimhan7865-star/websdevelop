@@ -1,69 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WebSDevelop</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WebSDevelop</title>
 
-    <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-            font-family:Arial, sans-serif;
-        }
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
 
-        body{
-            height:100vh;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-            background:linear-gradient(135deg,#4facfe,#00f2fe);
-        }
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
 
-        .container{
-            text-align:center;
-            background:#fff;
-            padding:40px;
-            border-radius:15px;
-            box-shadow:0 10px 25px rgba(0,0,0,0.2);
-        }
+.box{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    width:420px;
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
 
-        h1{
-            font-size:42px;
-            color:#333;
-            margin-bottom:25px;
-        }
+h1{
+    color:#2563eb;
+    margin-bottom:15px;
+}
 
-        button{
-            padding:12px 30px;
-            font-size:18px;
-            border:none;
-            border-radius:8px;
-            background:#007BFF;
-            color:white;
-            cursor:pointer;
-            transition:0.3s;
-        }
+p{
+    color:#555;
+    margin-bottom:25px;
+    font-size:18px;
+}
 
-        button:hover{
-            background:#0056b3;
-        }
-    </style>
+button{
+    background:#ff0000;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#cc0000;
+    transform:scale(1.05);
+}
+</style>
+
 </head>
 <body>
 
-<div class="container">
-    <h1>WebSDevelop</h1>
+<div class="box">
+    <h1>🚀 Welcome to WebSDevelop</h1>
+    <p>Subscribe My Channel For Amazing Website Tutorials!</p>
 
     <button onclick="subscribe()">
-        Subscribe
+        🔔 Subscribe Now
     </button>
 </div>
 
 <script>
-function subscribe() {
-    alert("Thanks for subscribing!");
+function subscribe(){
+    alert("Thank You ❤️\nPlease Subscribe to WebSDevelop!");
 }
 </script>
 
